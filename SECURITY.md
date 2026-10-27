@@ -1,6 +1,7 @@
 # Security Policy
 
 ## Supported Versions
+Testing to see if SCA scan picks up mitigation
 
 None
 
